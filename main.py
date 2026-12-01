@@ -122,7 +122,7 @@ def S(b,k,d,al,be,pl,nc):
 def CM(b,k,nc):
  ms=GC(b,k)or GQ(b,k)
  if len(ms)==1:return ms[0]
- SC[0]=sum(V[p][i]for i,p in enumerate(b)if p);ND[0]=4000 if nc>23 else 0;bm=ms[0]
+ SC[0]=sum(V[p][i]for i,p in enumerate(b)if p);ND[0]=4000 if nc>28 else 0;bm=ms[0]
  for d in range(2,40):
   al=-10**6;cur=bm;od=ms[:];OM(b,od,bm);f1=1
   for mv in od:
